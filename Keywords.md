@@ -8,6 +8,7 @@ Del
 - Deletes the named window
 
 Delcol
+- TODO
 - Deletes the column, and all underlying windows
 
 Edit
