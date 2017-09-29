@@ -39,7 +39,7 @@ Mode
 - TODO
 - Toggles between UTF-8 encoded runes and ASCII byte representation
 
--Snarf
+Snarf
 - TODO (although mouse chord snarfing works on windows)
 - In a named window, overwrites the clipboard contents with the bytes in the dot selection
 
