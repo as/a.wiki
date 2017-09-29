@@ -13,7 +13,7 @@ Inserts and deletes are folded into writes. The compiler's output program only r
 - When the first pass of execution is complete, the log is full of instructions in the form `i 1 2 &string("a")`
 - The program evaluates the net direction of data change (growth or shrinkage) and resizes the real `text.Editor`
 - At this point, all of the inserts and deletes can be converted into `writes` that don't resize the buffer
-- This combination of steps linearizes the computation time for even unbearable constructions like `,x,........,....,..,.,i,hi,`
+- This combination of steps linearizes the computation time for even unbearable constructions like `,x,.,d,`
 - The writes are executed on the real `text.Editor` in linear time with respect to the size of the buffer
 - The compiled program can be run again, without recompilation
 
