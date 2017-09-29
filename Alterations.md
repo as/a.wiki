@@ -1,5 +1,7 @@
 # Look
-Look inspects the text around the cursor. It is triggered with mouse button 2.
+Look inspects the text around the cursor. It is triggered with mouse button 2. In standard Acme, issuing a look in the column tag or main tag is a no-op. In A, this fires a look event in all of the column's windows. If a look triggers in a grid tag, all columns issue the look event to their respective windows.
+
+![](https://github.com/as/a/raw/master/jump.png)
 
 
 # Install
